@@ -68,19 +68,12 @@ Tables in the wiki:
 
 []()
 
-=HktuixR8Fxs
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=HktuixR8Fxs">
          <img src="https://img.youtube.com/vi/HktuixR8Fxs/0.jpg" style="width:100%;">
       </a>
 </div>
-
-
-
-
-
-
 
 
 
